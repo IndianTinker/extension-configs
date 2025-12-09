@@ -1,0 +1,18 @@
+{
+    "selectors": {
+      "productName": "span.pipcom-price-module__name-decorator.notranslate",
+      "productCategory": "span.pipcom-text.pipcom-typography-label-l.pipcom-typography-regular.pipcom-price-module__description",
+      "price": "span.pipcom-price__integer"
+    },
+    "marketplaces": {
+      "wallapop": {
+        "base": "https://es.wallapop.com/search"
+      },
+      "vinted": {
+        "base": "https://www.vinted.es/catalog"
+      },
+      "milanuncios": {
+        "base": "https://www.milanuncios.com"
+      }
+    }
+  }

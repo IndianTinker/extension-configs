@@ -1,0 +1,48 @@
+{
+    "selectors": {
+      "personal": {
+        "invoiceLink": "a[href*=\"/your-orders/invoice/popover\"]",
+        "orderIdParam": "orderId"
+      },
+      "business": {
+        "popoverSpan": "span[data-action=\"a-popover\"][data-a-popover*=\"invoice/popover\"]",
+        "popoverUrlMatch": "/your-orders/invoice/popover"
+      },
+      "pagination": {
+        "container": "ul.a-pagination",
+        "selected": "li.a-selected a",
+        "last": "li.a-last a",
+        "disabledLast": "li.a-last.a-disabled",
+        "pageButtons": "li[id=\"paginationButton\"] a"
+      },
+      "details": {
+        "links": "a",
+        "requestKeywords": [
+          "request invoice", 
+          "solicitar factura", 
+          "rechnung anfordern", 
+          "demander une facture"
+        ],
+        "invoiceKeywords": [
+          "invoice", 
+          "factura", 
+          "rechnung", 
+          "facture", 
+          "ricevuta", 
+          "btw-factuur", 
+          "fatura"
+        ]
+      },
+      "orders": {
+        "card": ".js-order-card"
+      }
+    },
+    "settings": {
+      "scaningDelay": 500,
+      "downloadDelay": 1000
+    },
+    "version": 1
+  }
+  
+  
+  
